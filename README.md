@@ -38,15 +38,15 @@ Desenvolver uma solução capaz de identificar padrões associados ao abandono d
 
 ## Dataset
 
-Churn Modelling — 10.000 registros bancários.
+O projeto utiliza a base Churn Modelling, composta por 10.000 registros de clientes bancários.
 
-Fonte: https://www.kaggle.com/datasets/shrutimechlearn/churn-modelling
+Fonte: [Churn Modelling — Kaggle](https://www.kaggle.com/datasets/shrutimechlearn/churn-modelling)
 
-O arquivo CSV não está incluído neste repositório. Para executar o projeto, obtenha o dataset na fonte e coloque o arquivo Churn_Modelling.csv na pasta data.
+Para executar o projeto, baixe o arquivo `Churn_Modelling.csv` e coloque-o na pasta `data/`, localizada na raiz do projeto. Caso a pasta não exista, crie-a.
 
 ## Instalação
 
-Execute `npm install` para instalar as dependências.
+Execute `npm install` para instalar as dependências do projeto.
 
 ## Execução
 
