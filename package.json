@@ -12,6 +12,7 @@
   "type": "commonjs",
   "dependencies": {
     "csv-parse": "^7.0.3",
+    "jstat": "^1.9.6",
     "simple-statistics": "^8.0.0",
     "zod": "^4.6.7"
   }
