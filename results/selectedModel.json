@@ -1,0 +1,9 @@
+{
+  "modelo": "floresta",
+  "nome": "Random Forest",
+  "averagePrecision": 0.6505370872270442,
+  "rocAuc": 0.8165391357109149,
+  "f1Score": 0.41582608527951237,
+  "recall": 0.27177914110429446,
+  "desvio": 0.01950385085454213
+}

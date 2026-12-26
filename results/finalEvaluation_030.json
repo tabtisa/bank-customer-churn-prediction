@@ -1,0 +1,23 @@
+{
+  "modelo": "Random Forest",
+  "versao": "1.0.0",
+  "dataAvaliacao": "2026-12-26T21:59:11.671Z",
+  "quantidadeClientes": 2000,
+  "limiteClassificacao": 0.3,
+  "matrizConfusao": {
+    "vp": 177,
+    "vn": 1549,
+    "fp": 44,
+    "fn": 230
+  },
+  "metricas": {
+    "acuracia": 0.863,
+    "precisao": 0.8009049773755657,
+    "recall": 0.4348894348894349,
+    "especificidade": 0.9723791588198368,
+    "f1Score": 0.5636942675159236,
+    "rocAuc": 0.8352404793082758,
+    "prAuc": 0.6805978717741071,
+    "averagePrecision": 0.6457380039229996
+  }
+}
