@@ -33,7 +33,7 @@ const modeloExportado = {
     versao: '1.0.0',
     dataTreinamento: new Date().toISOString(),
     quantidadeClientes: treino.length,
-    limiteClassificacao: 0.5,
+    limiteClassificacao: 0.1,
     variaveis: modelo.variaveis,
     configuracao: {
         seed: 42,

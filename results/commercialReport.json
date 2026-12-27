@@ -1,0 +1,131 @@
+{
+  "dataGeracao": "2026-12-27T01:47:51.604Z",
+  "modelo": "Random Forest",
+  "versao": "1.0.0",
+  "limiteClassificacao": 0.1,
+  "tipoCarteira": "Demonstrativa - base de treinamento",
+  "indicadores": {
+    "totalClientes": 8000,
+    "clientesEmRisco": 1642,
+    "clientesCriticos": 539,
+    "taxaRisco": 0.20525,
+    "taxaAtividade": 0.51325,
+    "saldoTotal": 615558697.4199985,
+    "saldoMedio": 76944.83717749981,
+    "saldoExposto": 152335650.57999983,
+    "exposicaoFinanceira": 0.24747542552560267,
+    "produtosPorCliente": 1.530625,
+    "scoreMedio": 0.08270423150000071
+  },
+  "segmentacao": [
+    {
+      "risco": "Baixo",
+      "quantidade": 6358,
+      "percentual": "79,47%"
+    },
+    {
+      "risco": "Moderado",
+      "quantidade": 733,
+      "percentual": "9,16%"
+    },
+    {
+      "risco": "Alto",
+      "quantidade": 370,
+      "percentual": "4,63%"
+    },
+    {
+      "risco": "Crítico",
+      "quantidade": 539,
+      "percentual": "6,74%"
+    }
+  ],
+  "exposicaoFinanceira": [
+    {
+      "risco": "Baixo",
+      "quantidade": 6358,
+      "saldoTotal": 463223046.84000003,
+      "saldoMedio": 72856.72331550803
+    },
+    {
+      "risco": "Moderado",
+      "quantidade": 733,
+      "saldoTotal": 69627820.33,
+      "saldoMedio": 94990.20508867667
+    },
+    {
+      "risco": "Alto",
+      "quantidade": 370,
+      "saldoTotal": 34030511.34,
+      "saldoMedio": 91974.35497297299
+    },
+    {
+      "risco": "Crítico",
+      "quantidade": 539,
+      "saldoTotal": 48677318.91000001,
+      "saldoMedio": 90310.42469387758
+    }
+  ],
+  "estrategias": [
+    {
+      "estrategia": "Contato imediato e atendimento personalizado",
+      "quantidade": 539,
+      "percentual": "6,74%"
+    },
+    {
+      "estrategia": "Campanha de reativação",
+      "quantidade": 684,
+      "percentual": "8,55%"
+    },
+    {
+      "estrategia": "Avaliação de necessidades e oferta adequada",
+      "quantidade": 344,
+      "percentual": "4,30%"
+    },
+    {
+      "estrategia": "Revisão do relacionamento bancário",
+      "quantidade": 9,
+      "percentual": "0,11%"
+    },
+    {
+      "estrategia": "Avaliação de interesse e elegibilidade para cartão",
+      "quantidade": 24,
+      "percentual": "0,30%"
+    },
+    {
+      "estrategia": "Acompanhamento preventivo",
+      "quantidade": 42,
+      "percentual": "0,53%"
+    },
+    {
+      "estrategia": "Manutenção do relacionamento",
+      "quantidade": 6358,
+      "percentual": "79,47%"
+    }
+  ],
+  "cenarios": [
+    {
+      "cenario": "Conservador",
+      "taxa": 0.05,
+      "saldoPreservado": 7616782.528999992,
+      "saldoRemanescente": 144718868.05099985
+    },
+    {
+      "cenario": "Moderado",
+      "taxa": 0.1,
+      "saldoPreservado": 15233565.057999983,
+      "saldoRemanescente": 137102085.52199984
+    },
+    {
+      "cenario": "Otimista",
+      "taxa": 0.2,
+      "saldoPreservado": 30467130.115999967,
+      "saldoRemanescente": 121868520.46399987
+    },
+    {
+      "cenario": "Agressivo",
+      "taxa": 0.3,
+      "saldoPreservado": 45700695.17399995,
+      "saldoRemanescente": 106634955.40599988
+    }
+  ]
+}
